@@ -1,0 +1,268 @@
+.purchases-page {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.purchase-form-card,
+.table-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+}
+
+.purchase-form-card h3,
+.table-card h3 {
+  margin: 0 0 18px;
+  color: #111827;
+}
+
+.purchase-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.purchase-card-head h3 {
+  margin: 0;
+}
+
+.ai-ocr-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.ocr-dropzone {
+  position: relative;
+  border: 2px dashed #93c5fd;
+  background: #f8fbff;
+  border-radius: 12px;
+  padding: 16px 18px;
+  margin-bottom: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.ocr-dropzone.dragging {
+  border-color: #2563eb;
+  background: #eff6ff;
+}
+
+.ocr-dropzone.scanning {
+  border-color: #6366f1;
+  background: #eef2ff;
+}
+
+.ocr-hidden-input {
+  display: none;
+}
+
+.ocr-dropzone-content {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.ocr-icon-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: #dbeafe;
+  color: #1d4ed8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ocr-dropzone-content strong {
+  display: block;
+  font-size: 14.5px;
+  color: #111827;
+}
+
+.ocr-dropzone-content p {
+  margin: 3px 0 0;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.ocr-upload-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 16px;
+  border: none;
+  border-radius: 8px;
+  background: #1d4ed8;
+  color: #ffffff;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ocr-upload-btn:hover:not(:disabled) {
+  background: #1e40af;
+}
+
+.ocr-upload-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.ocr-meta-banner {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-bottom: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 13px;
+  color: #334155;
+}
+
+.purchase-grid,
+.item-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.purchase-grid {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.purchase-grid input,
+.purchase-grid select,
+.item-row input,
+.item-row select {
+  height: 44px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 0 12px;
+  font-size: 14px;
+}
+
+.item-row button,
+.submit-btn {
+  height: 44px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.submit-btn {
+  width: 200px;
+  margin-top: 18px;
+}
+
+.item-row button:disabled,
+.submit-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.purchase-summary {
+  display: flex;
+  gap: 30px;
+  margin-top: 18px;
+  color: #111827;
+}
+
+.items-table {
+  overflow-x: auto;
+}
+
+.ocr-verify-row {
+  background: rgba(245, 158, 11, 0.1);
+}
+
+.ocr-verify-row td:first-child {
+  border-left: 4px solid #f59e0b;
+}
+
+.ocr-cell-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.inline-table-input {
+  height: 36px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 0 10px;
+  font-size: 13.5px;
+  background: #ffffff;
+}
+
+.qty-input {
+  width: 90px;
+}
+
+.rate-input {
+  width: 120px;
+}
+
+.ocr-extracted-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.verify-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #fef3c7;
+  color: #b45309;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.empty-cell {
+  text-align: center;
+  color: #6b7280;
+}
+
+.delete-btn {
+  border: none;
+  border-radius: 8px;
+  background: #fee2e2;
+  color: #dc2626;
+  padding: 8px 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 1000px) {
+  .purchase-grid,
+  .item-row {
+    grid-template-columns: 1fr;
+  }
+}

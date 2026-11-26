@@ -1,0 +1,162 @@
+.low-stock-page {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.stock-header-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+  border: 1px solid #eef2f7;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.stock-header-card h2 {
+  margin: 0;
+  font-size: 22px;
+  color: #111827;
+}
+
+.stock-header-card p {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.stock-header-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.quick-purchase-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 16px;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.quick-purchase-btn:hover {
+  background: #1d4ed8;
+}
+
+.stock-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.stock-kpi-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 18px 20px;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.05);
+  border: 1px solid #eef2f7;
+}
+
+.stock-kpi-card span {
+  font-size: 12px;
+  font-weight: 700;
+  color: #6b7280;
+  text-transform: uppercase;
+}
+
+.stock-kpi-card strong {
+  display: block;
+  margin-top: 8px;
+  font-size: 24px;
+  color: #111827;
+}
+
+.stock-kpi-card.critical strong {
+  color: #dc2626;
+}
+
+.stock-kpi-card.warning strong {
+  color: #d97706;
+}
+
+.stock-table-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+  border: 1px solid #eef2f7;
+  overflow-x: auto;
+}
+
+.stock-table-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.stock-table-title-row h3 {
+  margin: 0;
+  color: #111827;
+}
+
+.stock-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.stock-badge.critical {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.stock-badge.low {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.stock-badge.healthy {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.restock-link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.restock-link-btn:hover {
+  background: #dbeafe;
+}
+
+@media (max-width: 768px) {
+  .stock-kpi-grid {
+    grid-template-columns: 1fr;
+  }
+}
