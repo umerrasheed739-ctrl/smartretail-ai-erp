@@ -20,13 +20,31 @@ const aiRoutes = require("./routes/aiRoutes");
 
 const app = express();
 
+// Trust proxy (required for express-rate-limit behind Koyeb/Render/Railway reverse proxies)
+app.set("trust proxy", 1);
+
 // Security headers
 app.use(helmet());
 
-// Strict CORS configuration for local Vite frontend
+// Dynamic CORS: allow localhost:5173 + any origins in FRONTEND_URL env var (comma-separated)
+const allowedOrigins = new Set([
+  "http://localhost:5173",
+  ...(process.env.FRONTEND_URL || "")
+    .split(",")
+    .map((u) => u.trim())
+    .filter(Boolean),
+]);
+
 app.use(
   cors({
-    origin: "http://localhost:5173",
+    origin: (origin, callback) => {
+      // Allow requests with no origin (e.g. curl, Postman, server-to-server)
+      if (!origin || allowedOrigins.has(origin)) {
+        callback(null, true);
+      } else {
+        callback(new Error(`CORS: origin '${origin}' is not allowed`));
+      }
+    },
     credentials: true,
   })
 );
